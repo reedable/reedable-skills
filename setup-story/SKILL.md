@@ -5,33 +5,28 @@ description: Claim a development story and prepare its branch-named Git worktree
 
 # Set Up Story
 
-Use the project root as the common parent of the stories checkout, the
-implementation repositories, and their worktree directories.
+Keep the shared stories checkout on `main`. Resolve the implementation layout
+for each repository from the project instructions and its Git worktree list.
+Use the existing layout so new story worktrees live alongside their peers.
 
-```text
-<project-root>/
-  <project>-stories/
-  <repo>/
-  <repo>-worktree/
-    <branch>/
-```
-
-Repeat the repository and worktree directory pair for each implementation
-repository. Each `<repo>-worktree/` holds linked Git worktrees for ongoing work
-in that repository. Keep the shared stories checkout on `main`.
+- For a bare repository at `<repo>/.git` with linked worktrees under `<repo>/`,
+  create the story worktree at `<repo>/<branch>/`. Use the bare repository for
+  shared Git operations and the linked main checkout for main-branch edits.
+- For a regular repository at `<repo>/` with sibling worktrees, create the
+  story worktree at `<repo>-worktree/<branch>/`.
 
 1. Read the project instructions in `<project>-stories/` and use the selected
    Markdown story. When asked to pick a story, follow the project's priority
-   and readiness rules and exclude spikes, including files named
-   `spike__*.md`. If the user explicitly selects a spike, use it. If there is
-   no eligible story to pick or the user has neither selected a story nor asked
+   and readiness rules and exclude stories in `spike/` or
+   legacy files named `spike__*.md`. If the user explicitly selects a spike, use
+   it. If there is no eligible story to pick or the user has neither selected a story nor asked
    you to choose, ask which story to start. Identify the implementation
    repositories from the story and project instructions. Ask if the mapping is
    ambiguous.
 2. Claim the story before creating any implementation branch or worktree.
    In `<project>-stories/`, move the story from available or ready to active
-   using the project's documented mechanism. Complete any required commit
-   and push, then verify the claim. If the story is already active, verify
+   using the project's documented mechanism, preserving the category path. Complete any
+   required commit and push, then verify the claim. If the story is already active, verify
    that the claim belongs to this work before resuming. Resolve concurrent
    claims under the project's procedure. If the claim cannot be verified,
    stop setup and report the blocker.
@@ -41,11 +36,13 @@ in that repository. Keep the shared stories checkout on `main`.
    for confirmation before retrying the signed commit. Keep signing enabled
    and create implementation branches or worktrees only after verifying the
    claim.
-3. Use the story filename without `.md` as the branch name. For each affected
-   repository, create a linked worktree at `<repo>-worktree/<branch>/` from
-   the project's documented base ref. If the branch or path already exists,
-   inspect it and reuse it only if it matches the intended repository and
-   branch. Preserve existing work.
+3. Derive the branch name using the tracker guide. For
+   `active/<category>/<slug>.md`, use `<category>/<slug>` and preserve the slash
+   in the worktree path. For already claimed legacy stories, keep their
+   existing branch names. In each affected repository, create a linked
+   worktree from the project's documented base ref. If the branch or path already
+   exists, inspect it and reuse it only if it matches the intended repository
+   and branch. Preserve existing work.
 4. Verify each worktree's repository, branch, and path. Set the implementation
    session title to the exact branch name. If the session cannot be renamed
    from the current interface, report the exact title to use. Report the
