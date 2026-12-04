@@ -6,7 +6,7 @@ description: Verify an active development story against its acceptance criteria 
 # Verify Story
 
 1. Identify the active story and every implementation worktree it affects. Use
-   the tracker's branch naming rule and the checked-out branches to confirm
+   the branch naming rule in the story guide and the checked-out branches to confirm
    the match. For a story at `active/<category>/<slug>.md`, match
    `<category>/<slug>`.
    Ask if the story or its implementation scope is ambiguous.

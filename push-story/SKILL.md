@@ -18,8 +18,8 @@ description: Verify story changes, commit and push them, and open a pull request
    requires neither a major nor a minor version bump. Apply the project's merge
    eligibility and approval rules.
 3. Report the commits, PR links, and any outstanding checks. End delivery once
-   the PRs are open and configured. Leave tracker closure to
-   [close-story](../close-story/SKILL.md) when the user requests it.
+   the PRs are open and configured. Use
+   [close-story](../close-story/SKILL.md) when the user asks to close the story.
 
 If a required GPG key is locked or GitHub access is unavailable, pause the
 blocked operation and ask the user for the help needed to resume. Reuse

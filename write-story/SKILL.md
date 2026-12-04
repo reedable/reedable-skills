@@ -5,11 +5,11 @@ description: Draft or update a development story from an idea, request, or exist
 
 # Write Story
 
-1. Identify the target project and its story tracker. Read the tracker's story
+1. Identify the target project and its stories repository. Read the story
    guide and relevant project instructions before drafting. Use the guide as
    the source of truth for format, filenames, categories, readiness, and status.
-   If the tracker or its guide is ambiguous, ask where to write the story.
-2. Search the tracker for existing stories and ideas about the same work. Update
+   If the stories repository or its guide is ambiguous, ask where to write the story.
+2. Search the stories repository for existing stories and ideas about the same work. Update
    the existing story when it covers the same outcome. When turning an idea into
    a story, follow the project's rules for retaining or retiring the idea.
 3. State the outcome, scope, and observable acceptance criteria. Preserve

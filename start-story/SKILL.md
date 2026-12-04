@@ -15,8 +15,8 @@ the story's requirements without waiting for a separate instruction to begin.
 
 Use the sibling [push-story](../push-story/SKILL.md) skill to push the implementation
 and open its PR. Honor explicit scope limits from the
-user. Use [close-story](../close-story/SKILL.md) when the user also requests
-tracker closure.
+user. Use [close-story](../close-story/SKILL.md) when the user also asks
+to close the story.
 
 If a step is blocked, follow its blocker procedure. Explain what is preventing
 progress and ask for the help needed to resume.

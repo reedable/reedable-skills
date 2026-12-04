@@ -36,7 +36,7 @@ Use the existing layout so new story worktrees live alongside their peers.
    for confirmation before retrying the signed commit. Keep signing enabled
    and create implementation branches or worktrees only after verifying the
    claim.
-3. Derive the branch name using the tracker guide. For
+3. Derive the branch name using the story guide. For
    `active/<category>/<slug>.md`, use `<category>/<slug>` and preserve the slash
    in the worktree path. For already claimed legacy stories, keep their
    existing branch names. In each affected repository, create a linked
