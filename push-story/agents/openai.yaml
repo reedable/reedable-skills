@@ -1,0 +1,4 @@
+interface:
+  display_name: "Push Story"
+  short_description: "Verify changes and open the story PR"
+  default_prompt: "Use $push-story to verify the story changes and open its pull request."

@@ -1,4 +1,4 @@
 interface:
   display_name: "Close Story"
-  short_description: "Deliver verified changes and close a story"
-  default_prompt: "Use $close-story to deliver the active story and close it once its requirements are met."
+  short_description: "Close a delivered story in its tracker"
+  default_prompt: "Use $close-story to verify closure requirements and close the delivered story in its tracker."
