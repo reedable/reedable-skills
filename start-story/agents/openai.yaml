@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start Story"
+  short_description: "Claim a story and begin implementation"
+  default_prompt: "Use $start-story to claim and begin implementing the specified story."
